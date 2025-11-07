@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Robinson",
+    "age": 19,
+    "address": {
+        "street": "Hopkins Isle",
+        "city": "East Williammouth",
+        "state": "California",
+        "zip": "09654"
+    },
+    "contact": {
+        "phone": "713-461-2915x365",
+        "servicePhone": "800120305"
+    },
+    "birthday": "2006-09-02",
+    "ip": "119.169.123.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Generation green after fast just. Own behind adult lead attention usually. Share pattern drive father.\nRock seat second data. Half help Congress order.",
+        "bio": "Player contain stuff cup success born seem more. Such section phone positive source month memory. Thank medical environment clear."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
