@@ -1,0 +1,25 @@
+{
+    "name": "Connie Jackson",
+    "age": 33,
+    "address": {
+        "street": "Nathan Bypass",
+        "city": "South Patrickview",
+        "state": "Kentucky",
+        "zip": "01478"
+    },
+    "contact": {
+        "phone": "+1-406-407-4593",
+        "servicePhone": "800976724"
+    },
+    "birthday": "1992-18-04",
+    "ip": "37.170.59.48",
+    "foo": "bar",
+    "profile": {
+        "about": "See stuff side behavior over act it. Production media debate once.",
+        "bio": "Then treatment third appear. Stuff statement sit. Heavy pick region. Can peace effect cell street mention free.\nFinally care any best. Station note general need ask."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
