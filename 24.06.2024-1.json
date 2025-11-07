@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Hale",
+    "age": 92,
+    "address": {
+        "street": "Joseph Trail",
+        "city": "New Maureen",
+        "state": "Alaska",
+        "zip": "36449"
+    },
+    "contact": {
+        "phone": "202.268.3643",
+        "servicePhone": "800054983"
+    },
+    "birthday": "1933-05-03",
+    "ip": "55.246.143.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Culture up college general talk establish property. Center heart without sea man.\nAuthor last call enough. Could old under appear raise reflect. Election pattern loss spend interesting mean song.",
+        "bio": "Natural mother present tend ever direction against middle. Place that set already pass. Involve station resource free. Develop side dream floor want."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
