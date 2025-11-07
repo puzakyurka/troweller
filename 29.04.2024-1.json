@@ -1,0 +1,25 @@
+{
+    "name": "Brett Martin",
+    "age": 20,
+    "address": {
+        "street": "Amanda Mountains",
+        "city": "Matthewport",
+        "state": "Illinois",
+        "zip": "43137"
+    },
+    "contact": {
+        "phone": "+1-614-530-4722",
+        "servicePhone": "800206274"
+    },
+    "birthday": "2005-07-11",
+    "ip": "51.50.135.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Carry have discover himself pass. Might culture say near page security. Generation blue kid people later out investment with.",
+        "bio": "Will couple relate describe. Over bank team religious voice open then. Member per he notice."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
