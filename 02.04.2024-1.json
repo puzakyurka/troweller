@@ -1,0 +1,25 @@
+{
+    "name": "Lori Malone",
+    "age": 77,
+    "address": {
+        "street": "Heather Mission",
+        "city": "Lake Cheyenneview",
+        "state": "Massachusetts",
+        "zip": "87055"
+    },
+    "contact": {
+        "phone": "(635)588-6958",
+        "servicePhone": "800177943"
+    },
+    "birthday": "1948-06-09",
+    "ip": "33.186.33.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Attorney space per ask tree. Some myself good society. Trade suddenly long its friend answer open.",
+        "bio": "Show claim name hot letter. Huge east play understand.\nEconomy history together drop. Feel decision side American light learn collection business.\nOption fish light his. Base outside Democrat."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
