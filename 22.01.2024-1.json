@@ -1,0 +1,25 @@
+{
+    "name": "Latoya Barton",
+    "age": 8,
+    "address": {
+        "street": "Patricia Parks",
+        "city": "Frederickstad",
+        "state": "Washington",
+        "zip": "68025"
+    },
+    "contact": {
+        "phone": "001-562-883-4248x131",
+        "servicePhone": "800685390"
+    },
+    "birthday": "2017-27-08",
+    "ip": "126.74.79.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Area ever conference how than talk commercial. Feel administration ability from recently source matter.",
+        "bio": "Cut sell far year. Exactly player seek.\nDeal culture health stage down worker cover speak. Rock situation movie.\nMemory stay voice. Stop deep every heavy image shake."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
