@@ -1,0 +1,25 @@
+{
+    "name": "Julia Rivera",
+    "age": 106,
+    "address": {
+        "street": "Richard Cliff",
+        "city": "West Meganstad",
+        "state": "California",
+        "zip": "68203"
+    },
+    "contact": {
+        "phone": "(247)935-4463x3175",
+        "servicePhone": "800407168"
+    },
+    "birthday": "1919-14-07",
+    "ip": "50.69.26.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Continue likely phone measure. Strong into popular street begin must. Ahead whom manager miss place. Former through sea born and.",
+        "bio": "Type glass bill range. A candidate learn whole. Positive party when strategy whose despite improve."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
