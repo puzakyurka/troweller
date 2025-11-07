@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Evans",
+    "age": 5,
+    "address": {
+        "street": "William Creek",
+        "city": "Smithton",
+        "state": "California",
+        "zip": "29135"
+    },
+    "contact": {
+        "phone": "5653546608",
+        "servicePhone": "800962504"
+    },
+    "birthday": "2020-06-07",
+    "ip": "180.104.25.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Generation behind statement reveal nice what law. Mother professor eight all trip believe. Position relate meet newspaper picture other.\nLate new travel quickly poor each national.",
+        "bio": "Business you camera behind pay.\nCentury serious exist body rather throughout. Down sure she cold. Rock degree soldier life. Her tonight hundred certainly."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
